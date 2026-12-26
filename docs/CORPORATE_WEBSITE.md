@@ -1,11 +1,11 @@
-# NetHub Corporate Website & Public-Sector Strategy
+# NetHub Corporate Website, Technology Brand & Public-Sector Strategy
 
 **Status:** Strategic direction for the existing corporate website  
 **Repository:** `NetHub-Ltd/NetHubKe`  
 **Primary implementation:** `apps/frontend`  
 **Canonical public origin:** `https://nethub.co.ke` (confirm deployment configuration before launch)  
 **Document owner:** NetHub  
-**Last reviewed:** 24 December 2026
+**Last reviewed:** 26 December 2026
 
 ---
 
@@ -875,12 +875,12 @@ Assign an owner for:
 
 ### Change control
 A website implementation agent must not:
+- Invent a different positioning from the approved **business technology engineering** niche or discard recognisable NetHub brand assets and colours without a separate approval.
 - Remove existing routes or authentication functionality without an approved reason.
-- Remove existing routes or authentication functionality without an approved reason.
-- claim a certification, contract, customer, service or product feature without evidence.
-- publish confidential procurement or customer information.
-- create a new form, CRM, tender feed or document portal without an approved operational design.
-- treat this document as authorisation to change the NetHubKe Resource Server contract.
+- Claim a certification, contract, customer, service or product feature without evidence.
+- Publish confidential procurement or customer information.
+- Create a new form, CRM, tender feed or document portal without an approved operational design.
+- Treat this document as authorisation to change the NetHubKe Resource Server contract.
 
 The implementation agent should inspect the current code and relevant documentation first, propose the smallest coherent changes, preserve working behaviour, implement in phases, and report changed files, tests and any remaining evidence gaps.
 
